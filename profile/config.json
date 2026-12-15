@@ -1,0 +1,14 @@
+{
+ "user":"Aditya50032","name":"ADITYA","fullName":"Aditya Pathak",
+ "role":"Computer Science student  /  AI & ML",
+ "place":"Manipal University Jaipur  ·  India",
+ "log":[["Testing neural receivers on unseen channels with Sionna","now"],["Learning how language models predict the next character","ongoing"],["Expanded Apache ComDev’s guide to a first patch","Dec 2026"],["Built a small autograd engine from scratch in Python","Micrograd"]],
+ "tools":["Python","PyTorch","TensorFlow","Jupyter","Java","Git","GitHub","Linux","React","TypeScript","JavaScript","Vite","HTML5","CSS","FastAPI","Docker"],
+ "projects":[
+ ["Micrograd","I built a tiny neural network library in Python and wrote backpropagation from scratch.","Jupyter Notebook","Autograd","Python"],
+ ["ner-logistics-frontend","A dashboard for tracking route disruptions and transport access in Northeast India.","TypeScript","React","Vite"],
+ ["Bigram","I use character counts to estimate which letter comes next in a name.","Jupyter Notebook","NLP","Makemore"],
+ ["Netflix-Recommendation-System","A content-based recommender that finds similar titles in the Netflix catalog.","Jupyter Notebook","ML","Python"]
+ ],
+ "links":[["GitHub","https://github.com/Aditya50032"],["LinkedIn","https://www.linkedin.com/in/aditya-pathak50032/"],["Apache PR","https://github.com/apache/comdev-site/pull/274"],["Email","mailto:adityapathak4004@gmail.com"]]
+}
