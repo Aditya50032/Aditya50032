@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" alt="Aditya Pathak | Computer Science student  /  AI &amp; ML | Manipal University Jaipur  ·  India" src="profile/cards/header-light.svg"></picture></p>
 
-<!--
-**Aditya50032/Aditya50032** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" alt="Testing neural receivers on unseen channels with Sionna · Learning how language models predict the next character · Expanded Apache ComDev’s guide to a first patch · Built a small autograd engine from scratch in Python" src="profile/cards/about-light.svg"></picture></p>
 
-Here are some ideas to get you started:
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" alt="Python, PyTorch, TensorFlow, Jupyter, Java, Git, GitHub, Linux, React, TypeScript, JavaScript, Vite, HTML5, CSS, FastAPI, Docker" src="profile/cards/stack-light.svg"></picture></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt=" Commits 95, PRs 10, Issues 0, Stars 13, Repos 15" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt=" Languages by code size: Jupyter Notebook, TypeScript, JavaScript, HTML, Other" src="profile/cards/languages-light.svg"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt=" 122 contributions, current streak 1 days, longest 2 days" src="profile/cards/streak-light.svg"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" alt="Selected projects" src="profile/cards/projects-light.svg"></picture></p>
+
+<p align="center"><a href="https://github.com/Aditya50032/Micrograd"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project0-dark.svg"><img width="49%" alt="Micrograd: I built a tiny neural network library in Python and wrote backpropagation from scratch." src="profile/cards/project0-light.svg"></picture></a> <a href="https://github.com/Aditya50032/ner-logistics-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project1-dark.svg"><img width="49%" alt="ner-logistics-frontend: A dashboard for tracking route disruptions and transport access in Northeast India." src="profile/cards/project1-light.svg"></picture></a></p>
+
+<p align="center"><a href="https://github.com/Aditya50032/Bigram"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project2-dark.svg"><img width="49%" alt="Bigram: I use character counts to estimate which letter comes next in a name." src="profile/cards/project2-light.svg"></picture></a> <a href="https://github.com/Aditya50032/Netflix-Recommendation-System"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project3-dark.svg"><img width="49%" alt="Netflix-Recommendation-System: A content-based recommender that finds similar titles in the Netflix catalog." src="profile/cards/project3-light.svg"></picture></a></p>
+
+<p align="center"><a href="https://github.com/Aditya50032"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link0-dark.svg"><img width="23%" alt="GitHub" src="profile/cards/link0-light.svg"></picture></a> <a href="https://www.linkedin.com/in/aditya-pathak50032/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link1-dark.svg"><img width="23%" alt="LinkedIn" src="profile/cards/link1-light.svg"></picture></a> <a href="https://github.com/apache/comdev-site/pull/274"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link2-dark.svg"><img width="23%" alt="Apache PR" src="profile/cards/link2-light.svg"></picture></a> <a href="mailto:adityapathak4004@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link3-dark.svg"><img width="23%" alt="Email" src="profile/cards/link3-light.svg"></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img width="100%" alt="git push origin main · Everything up-to-date" src="profile/cards/footer-light.svg"></picture></p>
