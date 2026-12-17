@@ -4,9 +4,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" alt="Python, PyTorch, TensorFlow, Jupyter, Java, Git, GitHub, Linux, React, TypeScript, JavaScript, Vite, HTML5, CSS, FastAPI, Docker" src="profile/cards/stack-light.svg"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt=" Commits 95, PRs 10, Issues 0, Stars 13, Repos 15" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt=" Languages by code size: Jupyter Notebook, TypeScript, JavaScript, HTML, Other" src="profile/cards/languages-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt=" Commits 97, PRs 11, Issues 0, Stars 13, Repos 15" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt=" Languages by code size: Jupyter Notebook, TypeScript, JavaScript, HTML, Other" src="profile/cards/languages-light.svg"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt=" 122 contributions, current streak 1 days, longest 2 days" src="profile/cards/streak-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt=" 125 contributions, current streak 2 days, longest 2 days" src="profile/cards/streak-light.svg"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" alt="Selected projects" src="profile/cards/projects-light.svg"></picture></p>
 
